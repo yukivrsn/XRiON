@@ -1,0 +1,8 @@
+E:/UNITYProjects/XRiON5/.utmp/RelWithDebInfo/5p1s5k1g/arm64-v8a/CMakeFiles/edit_cache.dir
+E:/UNITYProjects/XRiON5/.utmp/RelWithDebInfo/5p1s5k1g/arm64-v8a/CMakeFiles/rebuild_cache.dir
+E:/UNITYProjects/XRiON5/.utmp/RelWithDebInfo/5p1s5k1g/arm64-v8a/GameActivity/CMakeFiles/game.dir
+E:/UNITYProjects/XRiON5/.utmp/RelWithDebInfo/5p1s5k1g/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+E:/UNITYProjects/XRiON5/.utmp/RelWithDebInfo/5p1s5k1g/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
+E:/UNITYProjects/XRiON5/.utmp/RelWithDebInfo/5p1s5k1g/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+E:/UNITYProjects/XRiON5/.utmp/RelWithDebInfo/5p1s5k1g/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+E:/UNITYProjects/XRiON5/.utmp/RelWithDebInfo/5p1s5k1g/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

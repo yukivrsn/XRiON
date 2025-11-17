@@ -1,0 +1,59 @@
+# =============== #
+# Unity Generated #
+# =============== #
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]serSettings/
+[Bb]uild*/
+
+# =============== #
+# Unity Cache     #
+# =============== #
+[Bb]urstCache/
+Artifacts/
+CrashReports/
+*.stacktrace
+
+# =============== #
+# Plastic SCM     #
+# =============== #
+.plastic/
+PlasticSCM/
+
+# =============== #
+# Asset Store     #
+# =============== #
+Assets/AssetStoreTools*
+
+# =============== #
+# VS / IDE        #
+# =============== #
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.tmp
+*.booproj
+*.pidb
+*.svd
+*.pdb
+*.mdb
+
+# =============== #
+# OS Files        #
+# =============== #
+.DS_Store
+Thumbs.db
+
+# =============== #
+# Misc            #
+# =============== #
+*.apk
+*.unitypackage
